@@ -52,3 +52,4 @@ ENTREGA.md
 # herramientas locales (los .md de los agentes sí se versionan)
 .claude/*
 !.claude/agents/
+scripts/keepalive.log
